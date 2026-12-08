@@ -81,3 +81,6 @@ big5-football-atlas/
 ├── tests/
 └── .streamlit/
 ```
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)]
+(https://big5-football-atlas.streamlit.app/)
