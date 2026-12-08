@@ -34,7 +34,7 @@ def theme_css(t):
     :root{--atlas-bg:BG;--atlas-panel:PANEL;--atlas-soft:SOFT;--atlas-fg:FG;--atlas-muted:MUTED;--atlas-accent:ACCENT;--atlas-border:BORDER;--atlas-on:ON}
     .stApp{background:BG;color:FG}
     [data-testid=stHeader]{background:BG;color:FG}
-    .block-container{max-width:1360px;padding-top:2rem;padding-bottom:3rem}
+    .block-container{max-width:1360px;padding-top:4rem;padding-bottom:3rem}
     .stApp h1,.stApp h2,.stApp h3{font-family:HEADING;letter-spacing:-.035em;color:FG}
     .stApp h1{font-size:2.1rem!important;font-weight:750;line-height:1.1}
     .stApp h3{font-size:1.65rem!important;margin-top:.5rem}
@@ -82,7 +82,7 @@ def theme_css(t):
     .stApp [data-testid=stSliderThumbValue] p{color:FG!important}
     .stApp label[data-testid=stRadioOption]:has(input:checked)>div>div:first-child{background:ACCENT!important;border-color:ACCENT!important}
     .atlas-page-note{font:.74rem Arial,sans-serif;letter-spacing:.12em;color:MUTED;text-transform:uppercase;margin:18px 0 4px}
-    @media(max-width:700px){.atlas-summary{gap:7px}.atlas-stat{padding:10px}.atlas-stat strong{font-size:1.2rem}.block-container{padding-top:1.3rem}.stApp h1{font-size:1.7rem!important}}
+    @media(max-width:700px){.atlas-summary{gap:7px}.atlas-stat{padding:10px}.atlas-stat strong{font-size:1.2rem}.block-container{padding-top:4rem}.stApp h1{font-size:1.7rem!important}}
     </style>'''.replace('HEADING',t['heading']).replace('RADIUS',t['radius']).replace('SHADOW',t['shadow']).replace('BORDER',t['border']).replace('PANEL',t['panel']).replace('ACCENT',t['accent']).replace('MUTED',t['muted']).replace('SOFT',t['panel_alt']).replace('ON',t['on_accent']).replace('BG',t['bg']).replace('FG',t['fg'])
 
 

@@ -9,6 +9,7 @@ import json
 import numpy as np
 import pandas as pd
 import streamlit as st
+from user_guide import quick_start, chart_guide
 
 ROOT = Path(__file__).resolve().parent
 LG = ['Premier League', 'La Liga', 'Serie A', 'Bundesliga', 'Ligue 1']
@@ -149,7 +150,7 @@ def render_dashboard(pages, part=None):
         st.session_state['atlas_theme']=requested_theme if requested_theme in THEMES else 'stadium'
     t=current_theme()
     st.markdown(theme_css(t),unsafe_allow_html=True)
-    left,right=st.columns([3,1])
+    left, right = st.columns([3, 1], vertical_alignment="center")
     with left:
         st.markdown('<div class="atlas-eyebrow">FOOTBALL / DATA EXPLORER</div>',unsafe_allow_html=True)
         st.title('Big 5 Football Atlas')
@@ -164,6 +165,7 @@ def render_dashboard(pages, part=None):
     st.markdown(f'<div class="atlas-summary"><div class="atlas-stat"><strong>{len(p):,}</strong><span>PLAYER–CLUB RECORDS</span></div>'
                 f'<div class="atlas-stat"><strong>{p.Squad.nunique()}</strong><span>CLUBS</span></div>'
                 '<div class="atlas-stat"><strong>5</strong><span>EUROPEAN LEAGUES</span></div></div>',unsafe_allow_html=True)
+    quick_start()
     pages=sorted(pages,key=lambda page:page.order)
     requested=st.query_params.get('chart')
     scope=part or 'all'
@@ -180,4 +182,5 @@ def render_dashboard(pages, part=None):
     st.query_params['chart']=page.id
     st.subheader(page.title)
     st.caption(page.description)
+    chart_guide(page.id)
     page.render(p,gk)
