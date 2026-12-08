@@ -1,0 +1,24 @@
+Ham veri: 2854 satir x 165 sutun
+Secilen sutun: 40 (165 sutundan)
+Tamamen ayni / bos satir: 0 (silindi)
+Nation bos: 0 satir -> 'UNK': []
+Age bos: 8 satir (yas grubu 'Bilinmiyor'; yas grafiklerinde disarida kalir)
+  kontrol [Min > MP*95]: 0 satir
+  kontrol [Gls > Sh (saha oyuncusu)]: 1 satir -> ['Kevin Vogt']
+  kontrol [SoT > Sh]: 0 satir
+  kontrol [PassCmp > PassAtt]: 0 satir
+  kontrol [DribbleSucc > TakeOnsAtt]: 0 satir
+  kontrol [xG<0 veya xAG<0]: 0 satir
+  kontrol [Yas 15-42 disi]: 0 satir
+Saha sutunlarinda eksik: yok
+Sezon icinde kulup degistiren oyuncu: 147; ayni isimli farkli kisi: 5
+Kaleci olmayan ama kaleci verisi dolu: 0
+Kaleci: 212; SavePct bos: 6 (hata degil: hic sut yememis kalecilerde oran tanimsiz)
+Aykiri deger (IQR, saha oyuncusu >=900 dk) - gercek yildiz performansi, SILINMEDI:
+  Gls  ust sinir  10.00  asan:  77  en uc: ['Kylian Mbappé', 'Mohamed Salah']
+  Ast  ust sinir   7.50  asan:  56  en uc: ['Mohamed Salah', 'Michael Olise']
+  xG   ust sinir   8.24  asan: 111  en uc: ['Robert Lewandowski', 'Kylian Mbappé']
+  KP   ust sinir  55.50  asan:  57  en uc: ['Alex Baena', 'Bruno Fernandes']
+  Tkl  ust sinir  85.00  asan:  26  en uc: ['Idrissa Gana Gueye', 'Daniel Muñoz']
+
+Yazildi: players_clean.csv (2854 x 38), goalkeepers_clean.csv (212 x 10)

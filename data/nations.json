@@ -1,0 +1,454 @@
+{
+  "ALB": {
+    "iso": "ALB",
+    "n": "Albania"
+  },
+  "ALG": {
+    "iso": "DZA",
+    "n": "Algeria"
+  },
+  "ANG": {
+    "iso": "AGO",
+    "n": "Angola"
+  },
+  "ARG": {
+    "iso": "ARG",
+    "n": "Argentina"
+  },
+  "ARM": {
+    "iso": "ARM",
+    "n": "Armenia"
+  },
+  "AUS": {
+    "iso": "AUS",
+    "n": "Australia"
+  },
+  "AUT": {
+    "iso": "AUT",
+    "n": "Austria"
+  },
+  "BAN": {
+    "iso": "BGD",
+    "n": "Bangladesh"
+  },
+  "BDI": {
+    "iso": "BDI",
+    "n": "Burundi"
+  },
+  "BEL": {
+    "iso": "BEL",
+    "n": "Belgium"
+  },
+  "BEN": {
+    "iso": "BEN",
+    "n": "Benin"
+  },
+  "BFA": {
+    "iso": "BFA",
+    "n": "Burkina Faso"
+  },
+  "BIH": {
+    "iso": "BIH",
+    "n": "Bosnia & Herzegovina"
+  },
+  "BRA": {
+    "iso": "BRA",
+    "n": "Brazil"
+  },
+  "CAN": {
+    "iso": "CAN",
+    "n": "Canada"
+  },
+  "CGO": {
+    "iso": "COG",
+    "n": "Congo - Brazzaville"
+  },
+  "CHI": {
+    "iso": "CHL",
+    "n": "Chile"
+  },
+  "CIV": {
+    "iso": "CIV",
+    "n": "Côte d’Ivoire"
+  },
+  "CMR": {
+    "iso": "CMR",
+    "n": "Cameroon"
+  },
+  "COD": {
+    "iso": "COD",
+    "n": "Congo - Kinshasa"
+  },
+  "COL": {
+    "iso": "COL",
+    "n": "Colombia"
+  },
+  "COM": {
+    "iso": "COM",
+    "n": "Comoros"
+  },
+  "CPV": {
+    "iso": "CPV",
+    "n": "Cape Verde"
+  },
+  "CRC": {
+    "iso": "CRI",
+    "n": "Costa Rica"
+  },
+  "CRO": {
+    "iso": "HRV",
+    "n": "Croatia"
+  },
+  "CTA": {
+    "iso": "CAF",
+    "n": "Central African Republic"
+  },
+  "CYP": {
+    "iso": "CYP",
+    "n": "Cyprus"
+  },
+  "CZE": {
+    "iso": "CZE",
+    "n": "Czechia"
+  },
+  "DEN": {
+    "iso": "DNK",
+    "n": "Denmark"
+  },
+  "DOM": {
+    "iso": "DOM",
+    "n": "Dominican Republic"
+  },
+  "ECU": {
+    "iso": "ECU",
+    "n": "Ecuador"
+  },
+  "EGY": {
+    "iso": "EGY",
+    "n": "Egypt"
+  },
+  "ENG": {
+    "iso": "GBR",
+    "n": "England"
+  },
+  "EQG": {
+    "iso": "GNQ",
+    "n": "Equatorial Guinea"
+  },
+  "ESP": {
+    "iso": "ESP",
+    "n": "Spain"
+  },
+  "EST": {
+    "iso": "EST",
+    "n": "Estonia"
+  },
+  "FIN": {
+    "iso": "FIN",
+    "n": "Finland"
+  },
+  "FRA": {
+    "iso": "FRA",
+    "n": "France"
+  },
+  "GAB": {
+    "iso": "GAB",
+    "n": "Gabon"
+  },
+  "GAM": {
+    "iso": "GMB",
+    "n": "Gambia"
+  },
+  "GEO": {
+    "iso": "GEO",
+    "n": "Georgia"
+  },
+  "GER": {
+    "iso": "DEU",
+    "n": "Germany"
+  },
+  "GHA": {
+    "iso": "GHA",
+    "n": "Ghana"
+  },
+  "GLP": {
+    "iso": "GLP",
+    "n": "Guadeloupe"
+  },
+  "GNB": {
+    "iso": "GNB",
+    "n": "Guinea-Bissau"
+  },
+  "GRE": {
+    "iso": "GRC",
+    "n": "Greece"
+  },
+  "GUF": {
+    "iso": "GUF",
+    "n": "French Guiana"
+  },
+  "GUI": {
+    "iso": "GIN",
+    "n": "Guinea"
+  },
+  "HAI": {
+    "iso": "HTI",
+    "n": "Haiti"
+  },
+  "HUN": {
+    "iso": "HUN",
+    "n": "Hungary"
+  },
+  "IDN": {
+    "iso": "IDN",
+    "n": "Indonesia"
+  },
+  "IRL": {
+    "iso": "IRL",
+    "n": "Ireland"
+  },
+  "IRN": {
+    "iso": "IRN",
+    "n": "Iran"
+  },
+  "IRQ": {
+    "iso": "IRQ",
+    "n": "Iraq"
+  },
+  "ISL": {
+    "iso": "ISL",
+    "n": "Iceland"
+  },
+  "ISR": {
+    "iso": "ISR",
+    "n": "Israel"
+  },
+  "ITA": {
+    "iso": "ITA",
+    "n": "Italy"
+  },
+  "JAM": {
+    "iso": "JAM",
+    "n": "Jamaica"
+  },
+  "JOR": {
+    "iso": "JOR",
+    "n": "Jordan"
+  },
+  "JPN": {
+    "iso": "JPN",
+    "n": "Japan"
+  },
+  "KEN": {
+    "iso": "KEN",
+    "n": "Kenya"
+  },
+  "KOR": {
+    "iso": "KOR",
+    "n": "South Korea"
+  },
+  "KSA": {
+    "iso": "SAU",
+    "n": "Saudi Arabia"
+  },
+  "KVX": {
+    "iso": "XKX",
+    "n": "Kosovo"
+  },
+  "LBY": {
+    "iso": "LBY",
+    "n": "Libya"
+  },
+  "LTU": {
+    "iso": "LTU",
+    "n": "Lithuania"
+  },
+  "LUX": {
+    "iso": "LUX",
+    "n": "Luxembourg"
+  },
+  "MAD": {
+    "iso": "MDG",
+    "n": "Madagascar"
+  },
+  "MAR": {
+    "iso": "MAR",
+    "n": "Morocco"
+  },
+  "MAS": {
+    "iso": "MYS",
+    "n": "Malaysia"
+  },
+  "MDA": {
+    "iso": "MDA",
+    "n": "Moldova"
+  },
+  "MEX": {
+    "iso": "MEX",
+    "n": "Mexico"
+  },
+  "MKD": {
+    "iso": "MKD",
+    "n": "North Macedonia"
+  },
+  "MLI": {
+    "iso": "MLI",
+    "n": "Mali"
+  },
+  "MLT": {
+    "iso": "MLT",
+    "n": "Malta"
+  },
+  "MNE": {
+    "iso": "MNE",
+    "n": "Montenegro"
+  },
+  "MOZ": {
+    "iso": "MOZ",
+    "n": "Mozambique"
+  },
+  "MSR": {
+    "iso": "MSR",
+    "n": "Montserrat"
+  },
+  "MTQ": {
+    "iso": "MTQ",
+    "n": "Martinique"
+  },
+  "NED": {
+    "iso": "NLD",
+    "n": "Netherlands"
+  },
+  "NGA": {
+    "iso": "NGA",
+    "n": "Nigeria"
+  },
+  "NIR": {
+    "iso": "GBR",
+    "n": "Northern Ireland"
+  },
+  "NOR": {
+    "iso": "NOR",
+    "n": "Norway"
+  },
+  "NZL": {
+    "iso": "NZL",
+    "n": "New Zealand"
+  },
+  "PAN": {
+    "iso": "PAN",
+    "n": "Panama"
+  },
+  "PAR": {
+    "iso": "PRY",
+    "n": "Paraguay"
+  },
+  "PER": {
+    "iso": "PER",
+    "n": "Peru"
+  },
+  "PHI": {
+    "iso": "PHL",
+    "n": "Philippines"
+  },
+  "POL": {
+    "iso": "POL",
+    "n": "Poland"
+  },
+  "POR": {
+    "iso": "PRT",
+    "n": "Portugal"
+  },
+  "PUR": {
+    "iso": "PRI",
+    "n": "Puerto Rico"
+  },
+  "ROU": {
+    "iso": "ROU",
+    "n": "Romania"
+  },
+  "RUS": {
+    "iso": "RUS",
+    "n": "Russia"
+  },
+  "SCO": {
+    "iso": "GBR",
+    "n": "Scotland"
+  },
+  "SEN": {
+    "iso": "SEN",
+    "n": "Senegal"
+  },
+  "SLE": {
+    "iso": "SLE",
+    "n": "Sierra Leone"
+  },
+  "SRB": {
+    "iso": "SRB",
+    "n": "Serbia"
+  },
+  "SUI": {
+    "iso": "CHE",
+    "n": "Switzerland"
+  },
+  "SUR": {
+    "iso": "SUR",
+    "n": "Suriname"
+  },
+  "SVK": {
+    "iso": "SVK",
+    "n": "Slovakia"
+  },
+  "SVN": {
+    "iso": "SVN",
+    "n": "Slovenia"
+  },
+  "SWE": {
+    "iso": "SWE",
+    "n": "Sweden"
+  },
+  "TOG": {
+    "iso": "TGO",
+    "n": "Togo"
+  },
+  "TUN": {
+    "iso": "TUN",
+    "n": "Tunisia"
+  },
+  "TUR": {
+    "iso": "TUR",
+    "n": "Türkiye"
+  },
+  "UKR": {
+    "iso": "UKR",
+    "n": "Ukraine"
+  },
+  "URU": {
+    "iso": "URY",
+    "n": "Uruguay"
+  },
+  "USA": {
+    "iso": "USA",
+    "n": "United States"
+  },
+  "UZB": {
+    "iso": "UZB",
+    "n": "Uzbekistan"
+  },
+  "VEN": {
+    "iso": "VEN",
+    "n": "Venezuela"
+  },
+  "WAL": {
+    "iso": "GBR",
+    "n": "Wales"
+  },
+  "ZAM": {
+    "iso": "ZMB",
+    "n": "Zambia"
+  },
+  "ZIM": {
+    "iso": "ZWE",
+    "n": "Zimbabwe"
+  }
+}
